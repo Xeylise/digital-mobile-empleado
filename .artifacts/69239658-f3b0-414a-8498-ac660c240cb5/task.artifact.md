@@ -1,0 +1,12 @@
+- [x] Update `MainActivity.kt` for navigation flow
+- [x] Implement `MainScaffold.kt` with Bottom Navigation
+- [x] Refactor `DashboardScreen.kt` to Home Overview (Remove menu)
+- [x] Implement `Cases` section:
+    - [x] `CasesListScreen.kt`
+    - [x] `CaseDetailScreen.kt`
+    - [x] `ReviewVerificationScreen.kt`
+    - [x] `DecisionSubmittedScreen.kt`
+- [x] Implement `More` section & Logout:
+    - [x] `MoreOptionsScreen.kt`
+    - [x] `LoggedOutScreen.kt`
+- [x] Final UI/UX review & verification
